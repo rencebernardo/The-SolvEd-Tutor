@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources - The SolvEd Tutor</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <button class="hamburger-menu" id="hamburgerMenu"><span></span><span></span><span></span></button>
+            <div class="logo"><i class="fas fa-book-open"></i><span>The SolvEd Tutor</span></div>
+            <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button>
+        </div>
+    </nav>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header"><h2>Menu</h2><button class="close-sidebar" id="closeSidebar"><i class="fas fa-times"></i></button></div>
+        <div class="search-box"><i class="fas fa-search"></i><input type="text" id="sidebarSearch" placeholder="Search subjects..."></div>
+        <ul class="sidebar-menu">
+            <li class="menu-item"><a href="../index.html"><i class="fas fa-home"></i> Home</a></li>
+            <li class="menu-category"><span><i class="fas fa-calculator"></i> Mathematics</span><ul class="submenu">
+                <li><a href="algebra.html">Algebra</a></li><li><a href="trigonometry.html">Trigonometry</a></li>
+                <li><a href="precalculus.html">Pre-Calculus</a></li><li><a href="calculus.html">Calculus</a></li></ul></li>
+            <li class="menu-category"><span><i class="fas fa-flask"></i> Science</span><ul class="submenu">
+                <li><a href="physics.html">Physics</a></li><li><a href="chemistry.html">Chemistry</a></li>
+                <li><a href="organic-chemistry.html">Organic Chemistry</a></li></ul></li>
+            <li class="menu-item"><a href="statistics.html"><i class="fas fa-chart-bar"></i> Statistics</a></li>
+            <li class="menu-item"><a href="formula-sheets.html"><i class="fas fa-file-pdf"></i> Formula Sheets</a></li>
+            <li class="menu-item"><a href="ebooks.html"><i class="fas fa-book"></i> E-books</a></li>
+            <li class="menu-item"><a href="resources.html"><i class="fas fa-link"></i> Useful Links</a></li>
+        </ul>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <main class="main-content">
+        <section class="subject-hero">
+            <div class="subject-hero-content"><h1>Resources</h1><p>External links and helpful study tools</p></div>
+        </section>
+
+        <section class="resources-section">
+            <div class="section-header"><h2>External Resources</h2><p>Curated links for additional learning</p></div>
+            <div class="resource-categories">
+                <div class="resource-category">
+                    <h3><i class="fas fa-calculator"></i> Mathematics</h3>
+                    <ul class="resource-list">
+                        <li><a href="https://www.desmos.com" target="_blank">Desmos - Graphing Calculator</a><span>Interactive graphing tool</span></li>
+                        <li><a href="https://www.wolframalpha.com" target="_blank">Wolfram Alpha</a><span>Computational knowledge engine</span></li>
+                        <li><a href="https://www.khanacademy.org" target="_blank">Khan Academy - Math</a><span>Free math video lessons</span></li>
+                        <li><a href="https://www.mathway.com" target="_blank">Mathway</a><span>Math problem solver</span></li>
+                        <li><a href="https://www.geogebra.org" target="_blank">GeoGebra</a><span>Dynamic geometry software</span></li>
+                    </ul>
+                </div>
+
+                <div class="resource-category">
+                    <h3><i class="fas fa-flask"></i> Science</h3>
+                    <ul class="resource-list">
+                        <li><a href="https://www.khanacademy.org/science" target="_blank">Khan Academy - Science</a><span>Free science video lessons</span></li>
+                        <li><a href="https://www.phetinteractive.org" target="_blank">PhET Simulations</a><span>Physics and chemistry simulations</span></li>
+                        <li><a href="https://www.youtube.com/@CrashCourse" target="_blank">Crash Course</a><span>Quick science explanations</span></li>
+                        <li><a href="https://www.sciencelearn.org" target="_blank">Science Learning Hub</a><span>Science education resources</span></li>
+                        <li><a href="https://www.amoeba.org" target="_blank">Amoeba Sisters</a><span>Biology and science videos</span></li>
+                    </ul>
+                </div>
+
+                <div class="resource-category">
+                    <h3><i class="fas fa-chart-bar"></i> Statistics</h3>
+                    <ul class="resource-list">
+                        <li><a href="https://www.jmp.com" target="_blank">JMP Statistical Software</a><span>Statistical analysis</span></li>
+                        <li><a href="https://www.r-project.org" target="_blank">R Project</a><span>Statistical computing</span></li>
+                        <li><a href="https://www.python.org" target="_blank">Python</a><span>Data analysis programming</span></li>
+                        <li><a href="https://www.tableau.com" target="_blank">Tableau</a><span>Data visualization</span></li>
+                        <li><a href="https://www.statkey.io" target="_blank">StatKey</a><span>Web-based statistics</span></li>
+                    </ul>
+                </div>
+
+                <div class="resource-category">
+                    <h3><i class="fas fa-book"></i> General Learning</h3>
+                    <ul class="resource-list">
+                        <li><a href="https://www.coursera.org" target="_blank">Coursera</a><span>Online university courses</span></li>
+                        <li><a href="https://www.edx.org" target="_blank">edX</a><span>Harvard and MIT courses</span></li>
+                        <li><a href="https://www.udemy.com" target="_blank">Udemy</a><span>Professional courses</span></li>
+                        <li><a href="https://www.skillshare.com" target="_blank">Skillshare</a><span>Creative learning platform</span></li>
+                        <li><a href="https://www.youtube.com/@3Blue1Brown" target="_blank">3Blue1Brown</a><span>Advanced math videos</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="tools-section">
+            <div class="section-header"><h2>Useful Tools</h2><p>Software and online tools for studying</p></div>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <i class="fas fa-calculator"></i>
+                    <h3>Scientific Calculator</h3>
+                    <p>Online scientific calculator for complex calculations</p>
+                    <button class="resource-btn">Try Now</button>
+                </div>
+                <div class="tool-card">
+                    <i class="fas fa-graph"></i>
+                    <h3>Graphing Tool</h3>
+                    <p>Interactive 2D and 3D graphing calculator</p>
+                    <button class="resource-btn">Try Now</button>
+                </div>
+                <div class="tool-card">
+                    <i class="fas fa-flask"></i>
+                    <h3>Unit Converter</h3>
+                    <p>Convert between different units of measurement</p>
+                    <button class="resource-btn">Try Now</button>
+                </div>
+                <div class="tool-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Data Plotter</h3>
+                    <p>Plot data points and create visualizations</p>
+                    <button class="resource-btn">Try Now</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="tips-section">
+            <div class="section-header"><h2>Study Tips</h2><p>Helpful advice for better learning</p></div>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Active Learning</h3>
+                    <p>Engage with material by taking notes, asking questions, and solving problems regularly</p>
+                </div>
+                <div class="tip-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Time Management</h3>
+                    <p>Study consistently in shorter sessions rather than cramming. Use the Pomodoro technique</p>
+                </div>
+                <div class="tip-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Study Groups</h3>
+                    <p>Join study groups to discuss topics, teach each other, and stay motivated</p>
+                </div>
+                <div class="tip-card">
+                    <i class="fas fa-pencil"></i>
+                    <h3>Practice Problems</h3>
+                    <p>Solve as many practice problems as possible to reinforce concepts</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <button class="back-to-top" id="backToTop" title="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section"><h3>The SolvEd Tutor</h3><p>Your trusted platform for educational excellence</p></div>
+            <div class="footer-section"><h4>Quick Links</h4><ul><li><a href="formula-sheets.html">Formula Sheets</a></li><li><a href="resources.html">Resources</a></li><li><a href="ebooks.html">E-books</a></li></ul></div>
+            <div class="footer-section"><h4>Contact</h4><p>Email: info@solvedtutor.com</p><p>Phone: 1-800-SOLVED</p></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2024 The SolvEd Tutor. All rights reserved.</p></div>
+    </footer>
+
+    <style>
+        .subject-hero { background: linear-gradient(135deg, #0066ff 0%, #0052cc 100%); color: white; padding: 80px var(--spacing-md); text-align: center; min-height: 300px; display: flex; align-items: center; justify-content: center; }
+        .subject-hero-content h1 { font-size: 3rem; margin-bottom: var(--spacing-md); font-weight: 800; }
+        .subject-hero-content p { font-size: 1.3rem; opacity: 0.95; font-weight: 300; }
+        .resources-section { padding: 80px var(--spacing-md); background-color: var(--bg-primary); transition: var(--transition); }
+        body.dark-mode .resources-section { background-color: var(--dark-bg-primary); }
+        .resource-categories { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--spacing-lg); }
+        .resource-category { background-color: var(--bg-secondary); padding: var(--spacing-lg); border-radius: 12px; box-shadow: 0 4px 12px var(--shadow-color); transition: var(--transition); }
+        body.dark-mode .resource-category { background-color: var(--dark-bg-secondary); box-shadow: 0 4px 12px var(--dark-shadow-color); }
+        .resource-category:hover { transform: translateY(-5px); box-shadow: 0 8px 20px var(--shadow-color); }
+        .resource-category h3 { color: var(--accent-color); margin-bottom: var(--spacing-md); font-size: 1.3rem; display: flex; align-items: center; gap: var(--spacing-sm); }
+        body.dark-mode .resource-category h3 { color: var(--accent-color); }
+        .resource-list { list-style: none; }
+        .resource-list li { margin-bottom: var(--spacing-md); }
+        .resource-list a { color: var(--accent-color); text-decoration: none; font-weight: 600; transition: var(--transition); display: block; }
+        .resource-list a:hover { color: var(--accent-hover); }
+        .resource-list span { display: block; color: var(--text-secondary); font-size: 0.85rem; margin-top: 4px; font-weight: normal; }
+        body.dark-mode .resource-list span { color: var(--dark-text-secondary); }
+        .tools-section { padding: 80px var(--spacing-md); background-color: var(--bg-secondary); transition: var(--transition); }
+        body.dark-mode .tools-section { background-color: var(--dark-bg-secondary); }
+        .tools-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--spacing-lg); }
+        .tool-card { background-color: var(--bg-primary); padding: var(--spacing-lg); border-radius: 12px; text-align: center; box-shadow: 0 4px 12px var(--shadow-color); transition: var(--transition); }
+        body.dark-mode .tool-card { background-color: var(--dark-bg-tertiary); box-shadow: 0 4px 12px var(--dark-shadow-color); }
+        .tool-card:hover { transform: translateY(-8px); box-shadow: 0 12px 30px var(--shadow-color); }
+        body.dark-mode .tool-card:hover { box-shadow: 0 12px 30px var(--dark-shadow-color); }
+        .tool-card i { font-size: 3rem; color: var(--accent-color); margin-bottom: var(--spacing-md); }
+        .tool-card h3 { color: var(--text-primary); margin-bottom: var(--spacing-xs); }
+        body.dark-mode .tool-card h3 { color: var(--dark-text-primary); }
+        .tool-card p { color: var(--text-secondary); margin-bottom: var(--spacing-md); }
+        body.dark-mode .tool-card p { color: var(--dark-text-secondary); }
+        .tips-section { padding: 80px var(--spacing-md); background-color: var(--bg-primary); transition: var(--transition); }
+        body.dark-mode .tips-section { background-color: var(--dark-bg-primary); }
+        .tips-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--spacing-lg); }
+        .tip-card { background-color: var(--bg-secondary); padding: var(--spacing-lg); border-radius: 12px; text-align: center; box-shadow: 0 4px 12px var(--shadow-color); transition: var(--transition); }
+        body.dark-mode .tip-card { background-color: var(--dark-bg-secondary); box-shadow: 0 4px 12px var(--dark-shadow-color); }
+        .tip-card i { font-size: 2.5rem; color: var(--accent-color); margin-bottom: var(--spacing-md); }
+        .tip-card h3 { color: var(--text-primary); margin-bottom: var(--spacing-xs); }
+        body.dark-mode .tip-card h3 { color: var(--dark-text-primary); }
+        .tip-card p { color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6; }
+        body.dark-mode .tip-card p { color: var(--dark-text-secondary); }
+        .resource-btn { background-color: var(--accent-color); color: white; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; font-weight: 600; transition: var(--transition); }
+        .resource-btn:hover { background-color: var(--accent-hover); transform: translateY(-2px); }
+        .section-header { text-align: center; margin-bottom: 50px; }
+        .section-header h2 { font-size: 2.5rem; margin-bottom: var(--spacing-sm); color: var(--text-primary); }
+        body.dark-mode .section-header h2 { color: var(--dark-text-primary); }
+        .section-header p { font-size: 1.2rem; color: var(--text-secondary); }
+        body.dark-mode .section-header p { color: var(--dark-text-secondary); }
+        @media (max-width: 768px) { .subject-hero-content h1 { font-size: 2.2rem; } .resource-categories, .tools-grid, .tips-grid { grid-template-columns: 1fr; } }
+    </style>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

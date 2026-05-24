@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The SolvEd Tutor - Modern Educational Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <button class="hamburger-menu" id="hamburgerMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="logo">
+                <i class="fas fa-book-open"></i>
+                <span>The SolvEd Tutor</span>
+            </div>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Sidebar Menu -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>Menu</h2>
+            <button class="close-sidebar" id="closeSidebar">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" id="sidebarSearch" placeholder="Search subjects...">
+        </div>
+        <ul class="sidebar-menu">
+            <li class="menu-item">
+                <a href="index.html">
+                    <i class="fas fa-home"></i> Home
+                </a>
+            </li>
+            <li class="menu-category">
+                <span><i class="fas fa-calculator"></i> Mathematics</span>
+                <ul class="submenu">
+                    <li><a href="pages/algebra.html">Algebra</a></li>
+                    <li><a href="pages/trigonometry.html">Trigonometry</a></li>
+                    <li><a href="pages/precalculus.html">Pre-Calculus</a></li>
+                    <li><a href="pages/calculus.html">Calculus</a></li>
+                </ul>
+            </li>
+            <li class="menu-category">
+                <span><i class="fas fa-flask"></i> Science</span>
+                <ul class="submenu">
+                    <li><a href="pages/physics.html">Physics</a></li>
+                    <li><a href="pages/chemistry.html">Chemistry</a></li>
+                    <li><a href="pages/organic-chemistry.html">Organic Chemistry</a></li>
+                </ul>
+            </li>
+            <li class="menu-item">
+                <a href="pages/statistics.html">
+                    <i class="fas fa-chart-bar"></i> Statistics
+                </a>
+            </li>
+            <li class="menu-item">
+                <a href="pages/formula-sheets.html">
+                    <i class="fas fa-file-pdf"></i> Formula Sheets
+                </a>
+            </li>
+            <li class="menu-item">
+                <a href="pages/ebooks.html">
+                    <i class="fas fa-book"></i> E-books
+                </a>
+            </li>
+            <li class="menu-item">
+                <a href="pages/resources.html">
+                    <i class="fas fa-link"></i> Useful Links
+                </a>
+            </li>
+        </ul>
+    </aside>
+
+    <!-- Overlay for sidebar -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Master Your Subjects</h1>
+                <p class="hero-subtitle">Learn from comprehensive video tutorials, formula sheets, and expert resources</p>
+                <button class="cta-button" onclick="document.querySelector('.subjects-section').scrollIntoView({ behavior: 'smooth' })">
+                    Explore Now
+                </button>
+            </div>
+        </section>
+
+        <!-- Quick Stats -->
+        <section class="stats-section">
+            <div class="stats-container">
+                <div class="stat-card">
+                    <i class="fas fa-video"></i>
+                    <h3>500+</h3>
+                    <p>Video Tutorials</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-file-pdf"></i>
+                    <h3>200+</h3>
+                    <p>Formula Sheets</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-users"></i>
+                    <h3>50K+</h3>
+                    <p>Active Students</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-star"></i>
+                    <h3>4.9★</h3>
+                    <p>User Rating</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular Subjects Section -->
+        <section class="subjects-section">
+            <div class="section-header">
+                <h2>Popular Subjects</h2>
+                <p>Choose your subject and start learning</p>
+            </div>
+            <div class="subjects-grid">
+                <div class="subject-card" onclick="window.location.href='pages/algebra.html'">
+                    <div class="card-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Algebra</h3>
+                    <p>Linear equations, functions, and more</p>
+                    <span class="card-arrow"><i class="fas fa-arrow-right"></i></span>
+                </div>
+
+                <div class="subject-card" onclick="window.location.href='pages/trigonometry.html'">
+                    <div class="card-icon">
+                        <i class="fas fa-wave-square"></i>
+                    </div>
+                    <h3>Trigonometry</h3>
+                    <p>Angles, triangles, and identities</p>
+                    <span class="card-arrow"><i class="fas fa-arrow-right"></i></span>
+                </div>
+
+                <div class="subject-card" onclick="window.location.href='pages/physics.html'">
+                    <div class="card-icon">
+                        <i class="fas fa-atom"></i>
+                    </div>
+                    <h3>Physics</h3>
+                    <p>Motion, forces, and energy</p>
+                    <span class="card-arrow"><i class="fas fa-arrow-right"></i></span>
+                </div>
+
+                <div class="subject-card" onclick="window.location.href='pages/chemistry.html'">
+                    <div class="card-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Chemistry</h3>
+                    <p>Elements, reactions, and compounds</p>
+                    <span class="card-arrow"><i class="fas fa-arrow-right"></i></span>
+                </div>
+
+                <div class="subject-card" onclick="window.location.href='pages/statistics.html'">
+                    <div class="card-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Statistics</h3>
+                    <p>Data analysis and probability</p>
+                    <span class="card-arrow"><i class="fas fa-arrow-right"></i></span>
+                </div>
+
+                <div class="subject-card" onclick="window.location.href='pages/calculus.html'">
+                    <div class="card-icon">
+                        <i class="fas fa-infinity"></i>
+                    </div>
+                    <h3>Calculus</h3>
+                    <p>Limits, derivatives, and integrals</p>
+                    <span class="card-arrow"><i class="fas fa-arrow-right"></i></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Tutorials Section -->
+        <section class="tutorials-section">
+            <div class="section-header">
+                <h2>Featured Tutorials</h2>
+                <p>Learn from our most popular videos</p>
+            </div>
+            <div class="tutorials-grid">
+                <div class="tutorial-card">
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <div class="tutorial-info">
+                        <h3>Introduction to Algebra</h3>
+                        <p>Learn the basics of algebraic expressions and equations</p>
+                        <span class="duration">12:45</span>
+                    </div>
+                </div>
+
+                <div class="tutorial-card">
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <div class="tutorial-info">
+                        <h3>Trigonometric Functions</h3>
+                        <p>Master sine, cosine, and tangent functions</p>
+                        <span class="duration">15:20</span>
+                    </div>
+                </div>
+
+                <div class="tutorial-card">
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <div class="tutorial-info">
+                        <h3>Physics Fundamentals</h3>
+                        <p>Understanding motion, forces, and energy</p>
+                        <span class="duration">18:10</span>
+                    </div>
+                </div>
+
+                <div class="tutorial-card">
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <div class="tutorial-info">
+                        <h3>Chemical Reactions</h3>
+                        <p>Learn about balancing equations and reactions</p>
+                        <span class="duration">14:30</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resources Section -->
+        <section class="resources-section">
+            <div class="section-header">
+                <h2>Resources & Downloads</h2>
+                <p>Get access to formula sheets and study materials</p>
+            </div>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <i class="fas fa-file-pdf"></i>
+                    <h3>Algebra Formula Sheet</h3>
+                    <p>Complete reference for algebraic formulas</p>
+                    <button class="download-btn">
+                        <i class="fas fa-download"></i> Download
+                    </button>
+                </div>
+
+                <div class="resource-card">
+                    <i class="fas fa-file-pdf"></i>
+                    <h3>Trigonometry Reference</h3>
+                    <p>All trigonometric identities and formulas</p>
+                    <button class="download-btn">
+                        <i class="fas fa-download"></i> Download
+                    </button>
+                </div>
+
+                <div class="resource-card">
+                    <i class="fas fa-file-pdf"></i>
+                    <h3>Physics Constants</h3>
+                    <p>Essential physics constants and units</p>
+                    <button class="download-btn">
+                        <i class="fas fa-download"></i> Download
+                    </button>
+                </div>
+
+                <div class="resource-card">
+                    <i class="fas fa-file-pdf"></i>
+                    <h3>Chemistry Quick Guide</h3>
+                    <p>Periodic table and reaction types</p>
+                    <button class="download-btn">
+                        <i class="fas fa-download"></i> Download
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="cta-content">
+                <h2>Ready to Ace Your Exams?</h2>
+                <p>Join thousands of students using The SolvEd Tutor to improve their grades</p>
+                <button class="cta-button-secondary">Get Started Free</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" title="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>The SolvEd Tutor</h3>
+                <p>Your trusted platform for educational excellence</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="pages/formula-sheets.html">Formula Sheets</a></li>
+                    <li><a href="pages/resources.html">Resources</a></li>
+                    <li><a href="pages/ebooks.html">E-books</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: info@solvedtutor.com</p>
+                <p>Phone: 1-800-SOLVED</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 The SolvEd Tutor. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

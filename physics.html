@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics - The SolvEd Tutor</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <button class="hamburger-menu" id="hamburgerMenu"><span></span><span></span><span></span></button>
+            <div class="logo"><i class="fas fa-book-open"></i><span>The SolvEd Tutor</span></div>
+            <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button>
+        </div>
+    </nav>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header"><h2>Menu</h2><button class="close-sidebar" id="closeSidebar"><i class="fas fa-times"></i></button></div>
+        <div class="search-box"><i class="fas fa-search"></i><input type="text" id="sidebarSearch" placeholder="Search subjects..."></div>
+        <ul class="sidebar-menu">
+            <li class="menu-item"><a href="../index.html"><i class="fas fa-home"></i> Home</a></li>
+            <li class="menu-category"><span><i class="fas fa-calculator"></i> Mathematics</span><ul class="submenu">
+                <li><a href="algebra.html">Algebra</a></li><li><a href="trigonometry.html">Trigonometry</a></li>
+                <li><a href="precalculus.html">Pre-Calculus</a></li><li><a href="calculus.html">Calculus</a></li></ul></li>
+            <li class="menu-category"><span><i class="fas fa-flask"></i> Science</span><ul class="submenu">
+                <li><a href="physics.html">Physics</a></li><li><a href="chemistry.html">Chemistry</a></li>
+                <li><a href="organic-chemistry.html">Organic Chemistry</a></li></ul></li>
+            <li class="menu-item"><a href="statistics.html"><i class="fas fa-chart-bar"></i> Statistics</a></li>
+            <li class="menu-item"><a href="formula-sheets.html"><i class="fas fa-file-pdf"></i> Formula Sheets</a></li>
+            <li class="menu-item"><a href="ebooks.html"><i class="fas fa-book"></i> E-books</a></li>
+            <li class="menu-item"><a href="resources.html"><i class="fas fa-link"></i> Useful Links</a></li>
+        </ul>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <main class="main-content">
+        <section class="subject-hero">
+            <div class="subject-hero-content"><h1>Physics</h1><p>Explore motion, energy, forces, and the laws of nature</p></div>
+        </section>
+
+        <section class="subject-overview">
+            <div class="section-header"><h2>Topics Covered</h2><p>Comprehensive physics curriculum</p></div>
+            <div class="topics-grid">
+                <div class="topic-card"><i class="fas fa-running"></i><h3>Kinematics</h3><p>Motion and velocity</p></div>
+                <div class="topic-card"><i class="fas fa-arrow-right"></i><h3>Dynamics</h3><p>Forces and Newton's laws</p></div>
+                <div class="topic-card"><i class="fas fa-battery-three-quarters"></i><h3>Energy</h3><p>Work, power, and conservation</p></div>
+                <div class="topic-card"><i class="fas fa-redo"></i><h3>Circular Motion</h3><p>Rotation and angular momentum</p></div>
+                <div class="topic-card"><i class="fas fa-water"></i><h3>Waves</h3><p>Sound and light waves</p></div>
+                <div class="topic-card"><i class="fas fa-thermometer-half"></i><h3>Thermodynamics</h3><p>Heat and temperature</p></div>
+            </div>
+        </section>
+
+        <section class="video-tutorials">
+            <div class="section-header"><h2>Video Tutorials</h2><p>Master physics concepts</p></div>
+            <div class="videos-grid">
+                <div class="video-item">
+                    <div class="video-container"><iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe></div>
+                    <h3>Newton's Laws of Motion</h3><p>Understanding force, mass, and acceleration.</p><span class="duration">18:30</span>
+                </div>
+                <div class="video-item">
+                    <div class="video-container"><iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe></div>
+                    <h3>Energy and Work</h3><p>Conservation of energy and work-energy theorem.</p><span class="duration">20:15</span>
+                </div>
+                <div class="video-item">
+                    <div class="video-container"><iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe></div>
+                    <h3>Waves and Sound</h3><p>Wave properties and sound phenomena.</p><span class="duration">22:40</span>
+                </div>
+                <div class="video-item">
+                    <div class="video-container"><iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe></div>
+                    <h3>Electricity and Magnetism</h3><p>Electric fields, current, and magnetism.</p><span class="duration">25:10</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="formula-section">
+            <div class="section-header"><h2>Physics Formulas</h2><p>Essential physics equations</p></div>
+            <div class="formula-grid">
+                <div class="formula-card">
+                    <h3>Kinematics</h3>
+                    <div class="formula-content">
+                        <p><strong>v = u + at</strong></p>
+                        <p><strong>s = ut + ½at²</strong></p>
+                        <p><strong>v² = u² + 2as</strong></p>
+                    </div>
+                    <button class="download-btn"><i class="fas fa-download"></i> Download</button>
+                </div>
+                <div class="formula-card">
+                    <h3>Newton's Laws</h3>
+                    <div class="formula-content">
+                        <p><strong>F = ma</strong> (Force)</p>
+                        <p><strong>F = Gm₁m₂/r²</strong> (Gravity)</p>
+                    </div>
+                    <button class="download-btn"><i class="fas fa-download"></i> Download</button>
+                </div>
+                <div class="formula-card">
+                    <h3>Energy</h3>
+                    <div class="formula-content">
+                        <p><strong>KE = ½mv²</strong></p>
+                        <p><strong>PE = mgh</strong></p>
+                        <p><strong>W = Fs cos θ</strong></p>
+                    </div>
+                    <button class="download-btn"><i class="fas fa-download"></i> Download</button>
+                </div>
+                <div class="formula-card">
+                    <h3>Waves</h3>
+                    <div class="formula-content">
+                        <p><strong>v = fλ</strong></p>
+                        <p><strong>T = 1/f</strong></p>
+                    </div>
+                    <button class="download-btn"><i class="fas fa-download"></i> Download</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <button class="back-to-top" id="backToTop" title="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section"><h3>The SolvEd Tutor</h3><p>Your trusted platform for educational excellence</p></div>
+            <div class="footer-section"><h4>Quick Links</h4><ul><li><a href="formula-sheets.html">Formula Sheets</a></li><li><a href="resources.html">Resources</a></li><li><a href="ebooks.html">E-books</a></li></ul></div>
+            <div class="footer-section"><h4>Contact</h4><p>Email: info@solvedtutor.com</p><p>Phone: 1-800-SOLVED</p></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2024 The SolvEd Tutor. All rights reserved.</p></div>
+    </footer>
+
+    <style>
+        .subject-hero { background: linear-gradient(135deg, #0066ff 0%, #0052cc 100%); color: white; padding: 80px var(--spacing-md); text-align: center; min-height: 300px; display: flex; align-items: center; justify-content: center; }
+        .subject-hero-content h1 { font-size: 3rem; margin-bottom: var(--spacing-md); font-weight: 800; }
+        .subject-hero-content p { font-size: 1.3rem; opacity: 0.95; font-weight: 300; }
+        .subject-overview { padding: 80px var(--spacing-md); background-color: var(--bg-primary); transition: var(--transition); }
+        body.dark-mode .subject-overview { background-color: var(--dark-bg-primary); }
+        .topics-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--spacing-lg); }
+        .topic-card { background-color: var(--bg-secondary); padding: var(--spacing-lg); border-radius: 12px; text-align: center; cursor: pointer; transition: var(--transition); box-shadow: 0 4px 12px var(--shadow-color); }
+        body.dark-mode .topic-card { background-color: var(--dark-bg-secondary); box-shadow: 0 4px 12px var(--dark-shadow-color); }
+        .topic-card:hover { transform: translateY(-5px); box-shadow: 0 8px 20px var(--shadow-color); }
+        .topic-card i { font-size: 2.5rem; color: var(--accent-color); margin-bottom: var(--spacing-sm); }
+        .topic-card h3 { color: var(--text-primary); margin-bottom: var(--spacing-xs); }
+        body.dark-mode .topic-card h3 { color: var(--dark-text-primary); }
+        .topic-card p { color: var(--text-secondary); }
+        body.dark-mode .topic-card p { color: var(--dark-text-secondary); }
+        .video-tutorials { padding: 80px var(--spacing-md); background-color: var(--bg-secondary); transition: var(--transition); }
+        body.dark-mode .video-tutorials { background-color: var(--dark-bg-secondary); }
+        .videos-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--spacing-lg); }
+        .video-item { background-color: var(--bg-primary); border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px var(--shadow-color); transition: var(--transition); }
+        body.dark-mode .video-item { background-color: var(--dark-bg-secondary); box-shadow: 0 4px 12px var(--dark-shadow-color); }
+        .video-item:hover { transform: translateY(-8px); }
+        .video-item h3 { padding: 0 var(--spacing-md); padding-top: var(--spacing-md); color: var(--text-primary); }
+        body.dark-mode .video-item h3 { color: var(--dark-text-primary); }
+        .video-item p { padding: var(--spacing-sm) var(--spacing-md); color: var(--text-secondary); }
+        body.dark-mode .video-item p { color: var(--dark-text-secondary); }
+        .formula-section { padding: 80px var(--spacing-md); background-color: var(--bg-primary); transition: var(--transition); }
+        body.dark-mode .formula-section { background-color: var(--dark-bg-primary); }
+        .formula-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--spacing-lg); }
+        .formula-card { background-color: var(--bg-secondary); padding: var(--spacing-lg); border-radius: 12px; box-shadow: 0 4px 12px var(--shadow-color); transition: var(--transition); }
+        body.dark-mode .formula-card { background-color: var(--dark-bg-secondary); box-shadow: 0 4px 12px var(--dark-shadow-color); }
+        .formula-card h3 { color: var(--accent-color); margin-bottom: var(--spacing-md); }
+        .formula-content { margin-bottom: var(--spacing-lg); padding-bottom: var(--spacing-lg); border-bottom: 1px solid var(--border-color); }
+        body.dark-mode .formula-content { border-bottom-color: var(--dark-border-color); }
+        .formula-content p { margin-bottom: var(--spacing-sm); color: var(--text-secondary); }
+        body.dark-mode .formula-content p { color: var(--dark-text-secondary); }
+        .section-header { text-align: center; margin-bottom: 50px; }
+        .section-header h2 { font-size: 2.5rem; margin-bottom: var(--spacing-sm); color: var(--text-primary); }
+        body.dark-mode .section-header h2 { color: var(--dark-text-primary); }
+        .section-header p { font-size: 1.2rem; color: var(--text-secondary); }
+        body.dark-mode .section-header p { color: var(--dark-text-secondary); }
+        @media (max-width: 768px) { .subject-hero-content h1 { font-size: 2.2rem; } .topics-grid, .videos-grid, .formula-grid { grid-template-columns: 1fr; } }
+    </style>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

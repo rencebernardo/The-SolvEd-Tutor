@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algebra - The SolvEd Tutor</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <button class="hamburger-menu" id="hamburgerMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="logo">
+                <i class="fas fa-book-open"></i>
+                <span>The SolvEd Tutor</span>
+            </div>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Sidebar Menu -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>Menu</h2>
+            <button class="close-sidebar" id="closeSidebar">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" id="sidebarSearch" placeholder="Search subjects...">
+        </div>
+        <ul class="sidebar-menu">
+            <li class="menu-item">
+                <a href="../index.html">
+                    <i class="fas fa-home"></i> Home
+                </a>
+            </li>
+            <li class="menu-category">
+                <span><i class="fas fa-calculator"></i> Mathematics</span>
+                <ul class="submenu">
+                    <li><a href="algebra.html">Algebra</a></li>
+                    <li><a href="trigonometry.html">Trigonometry</a></li>
+                    <li><a href="precalculus.html">Pre-Calculus</a></li>
+                    <li><a href="calculus.html">Calculus</a></li>
+                </ul>
+            </li>
+            <li class="menu-category">
+                <span><i class="fas fa-flask"></i> Science</span>
+                <ul class="submenu">
+                    <li><a href="physics.html">Physics</a></li>
+                    <li><a href="chemistry.html">Chemistry</a></li>
+                    <li><a href="organic-chemistry.html">Organic Chemistry</a></li>
+                </ul>
+            </li>
+            <li class="menu-item">
+                <a href="statistics.html">
+                    <i class="fas fa-chart-bar"></i> Statistics
+                </a>
+            </li>
+            <li class="menu-item">
+                <a href="formula-sheets.html">
+                    <i class="fas fa-file-pdf"></i> Formula Sheets
+                </a>
+            </li>
+            <li class="menu-item">
+                <a href="ebooks.html">
+                    <i class="fas fa-book"></i> E-books
+                </a>
+            </li>
+            <li class="menu-item">
+                <a href="resources.html">
+                    <i class="fas fa-link"></i> Useful Links
+                </a>
+            </li>
+        </ul>
+    </aside>
+
+    <!-- Overlay for sidebar -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Subject Hero Section -->
+        <section class="subject-hero">
+            <div class="subject-hero-content">
+                <h1>Algebra</h1>
+                <p>Master algebraic concepts from linear equations to advanced functions</p>
+            </div>
+        </section>
+
+        <!-- Subject Overview -->
+        <section class="subject-overview">
+            <div class="section-header">
+                <h2>Topics Covered</h2>
+                <p>Comprehensive algebra curriculum</p>
+            </div>
+            <div class="topics-grid">
+                <div class="topic-card">
+                    <i class="fas fa-equals"></i>
+                    <h3>Linear Equations</h3>
+                    <p>Solving equations and inequalities</p>
+                </div>
+                <div class="topic-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Functions</h3>
+                    <p>Understanding and graphing functions</p>
+                </div>
+                <div class="topic-card">
+                    <i class="fas fa-square"></i>
+                    <h3>Exponents</h3>
+                    <p>Laws of exponents and powers</p>
+                </div>
+                <div class="topic-card">
+                    <i class="fas fa-cubes"></i>
+                    <h3>Factoring</h3>
+                    <p>Polynomial factoring techniques</p>
+                </div>
+                <div class="topic-card">
+                    <i class="fas fa-superscript"></i>
+                    <h3>Quadratic Equations</h3>
+                    <p>Solving and graphing parabolas</p>
+                </div>
+                <div class="topic-card">
+                    <i class="fas fa-radical"></i>
+                    <h3>Radicals</h3>
+                    <p>Radical expressions and equations</p>
+                </div>
+                <div class="topic-card">
+                    <i class="fas fa-divide"></i>
+                    <h3>Rational Expressions</h3>
+                    <p>Simplifying and solving rational functions</p>
+                </div>
+                <div class="topic-card">
+                    <i class="fas fa-i"></i>
+                    <h3>Complex Numbers</h3>
+                    <p>Imaginary and complex number operations</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Tutorials -->
+        <section class="video-tutorials">
+            <div class="section-header">
+                <h2>Video Tutorials</h2>
+                <p>Learn from comprehensive video lessons</p>
+            </div>
+            <div class="videos-grid">
+                <div class="video-item">
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <h3>Introduction to Linear Equations</h3>
+                    <p>Learn how to solve basic linear equations step by step.</p>
+                    <span class="duration">15:30</span>
+                </div>
+                <div class="video-item">
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <h3>Quadratic Equations & Parabolas</h3>
+                    <p>Master quadratic equations and their graphical representations.</p>
+                    <span class="duration">22:15</span>
+                </div>
+                <div class="video-item">
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <h3>Polynomials & Factoring</h3>
+                    <p>Complete guide to polynomial operations and factoring.</p>
+                    <span class="duration">18:45</span>
+                </div>
+                <div class="video-item">
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <h3>Functions & Transformations</h3>
+                    <p>Understand function transformations and compositions.</p>
+                    <span class="duration">20:10</span>
+                </div>
+                <div class="video-item">
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <h3>Systems of Equations</h3>
+                    <p>Solve systems of equations using various methods.</p>
+                    <span class="duration">17:20</span>
+                </div>
+                <div class="video-item">
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <h3>Exponential & Logarithmic Functions</h3>
+                    <p>Master exponential growth and logarithmic scales.</p>
+                    <span class="duration">19:50</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formula Sheet Section -->
+        <section class="formula-section">
+            <div class="section-header">
+                <h2>Algebra Formula Sheets</h2>
+                <p>Quick reference guides for all important formulas</p>
+            </div>
+            <div class="formula-grid">
+                <div class="formula-card">
+                    <h3>Basic Formulas</h3>
+                    <div class="formula-content">
+                        <p><strong>Quadratic Formula:</strong> x = (-b ± √(b² - 4ac)) / 2a</p>
+                        <p><strong>Slope:</strong> m = (y₂ - y₁) / (x₂ - x₁)</p>
+                        <p><strong>Distance:</strong> d = √((x₂ - x₁)² + (y₂ - y₁)²)</p>
+                        <p><strong>Midpoint:</strong> ((x₁ + x₂)/2, (y₁ + y₂)/2)</p>
+                    </div>
+                    <button class="download-btn">
+                        <i class="fas fa-download"></i> Download PDF
+                    </button>
+                </div>
+                <div class="formula-card">
+                    <h3>Exponent Rules</h3>
+                    <div class="formula-content">
+                        <p><strong>Product Rule:</strong> aᵐ · aⁿ = aᵐ⁺ⁿ</p>
+                        <p><strong>Quotient Rule:</strong> aᵐ / aⁿ = aᵐ⁻ⁿ</p>
+                        <p><strong>Power Rule:</strong> (aᵐ)ⁿ = aᵐⁿ</p>
+                        <p><strong>Negative Exponent:</strong> a⁻ⁿ = 1/aⁿ</p>
+                    </div>
+                    <button class="download-btn">
+                        <i class="fas fa-download"></i> Download PDF
+                    </button>
+                </div>
+                <div class="formula-card">
+                    <h3>Polynomial Identities</h3>
+                    <div class="formula-content">
+                        <p><strong>Difference of Squares:</strong> a² - b² = (a + b)(a - b)</p>
+                        <p><strong>Perfect Square:</strong> (a ± b)² = a² ± 2ab + b²</p>
+                        <p><strong>Sum of Cubes:</strong> a³ + b³ = (a + b)(a² - ab + b²)</p>
+                        <p><strong>Difference of Cubes:</strong> a³ - b³ = (a - b)(a² + ab + b²)</p>
+                    </div>
+                    <button class="download-btn">
+                        <i class="fas fa-download"></i> Download PDF
+                    </button>
+                </div>
+                <div class="formula-card">
+                    <h3>Logarithms</h3>
+                    <div class="formula-content">
+                        <p><strong>Product Rule:</strong> log(xy) = log(x) + log(y)</p>
+                        <p><strong>Quotient Rule:</strong> log(x/y) = log(x) - log(y)</p>
+                        <p><strong>Power Rule:</strong> log(xⁿ) = n·log(x)</p>
+                        <p><strong>Change of Base:</strong> logₐ(x) = log(x) / log(a)</p>
+                    </div>
+                    <button class="download-btn">
+                        <i class="fas fa-download"></i> Download PDF
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Notes Section -->
+        <section class="notes-section">
+            <div class="section-header">
+                <h2>Study Notes</h2>
+                <p>Important concepts and tips</p>
+            </div>
+            <div class="notes-grid">
+                <div class="note-card">
+                    <div class="note-header">
+                        <i class="fas fa-lightbulb"></i>
+                        <h3>Order of Operations</h3>
+                    </div>
+                    <p>Remember PEMDAS: Parentheses, Exponents, Multiplication & Division, Addition & Subtraction. Always follow this order when solving equations.</p>
+                </div>
+                <div class="note-card">
+                    <div class="note-header">
+                        <i class="fas fa-lightbulb"></i>
+                        <h3>Solving Linear Equations</h3>
+                    </div>
+                    <p>To solve linear equations, isolate the variable by using inverse operations. What you do to one side, you must do to the other.</p>
+                </div>
+                <div class="note-card">
+                    <div class="note-header">
+                        <i class="fas fa-lightbulb"></i>
+                        <h3>Graphing Functions</h3>
+                    </div>
+                    <p>Plot points by choosing values for x, calculating corresponding y values, and connecting the points. Use key features like intercepts and vertex.</p>
+                </div>
+                <div class="note-card">
+                    <div class="note-header">
+                        <i class="fas fa-lightbulb"></i>
+                        <h3>Factoring Techniques</h3>
+                    </div>
+                    <p>Always look for common factors first. Then try grouping, difference of squares, or trinomial factoring. Practice is key!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practice Resources -->
+        <section class="practice-section">
+            <div class="section-header">
+                <h2>Practice Resources</h2>
+                <p>Strengthen your algebra skills</p>
+            </div>
+            <div class="resource-cards">
+                <div class="practice-card">
+                    <i class="fas fa-pencil-alt"></i>
+                    <h3>Practice Problems</h3>
+                    <p>100+ solved problems with step-by-step solutions</p>
+                    <button class="resource-btn">Start Practicing</button>
+                </div>
+                <div class="practice-card">
+                    <i class="fas fa-flask"></i>
+                    <h3>Interactive Quizzes</h3>
+                    <p>Test your knowledge with interactive quizzes</p>
+                    <button class="resource-btn">Take Quiz</button>
+                </div>
+                <div class="practice-card">
+                    <i class="fas fa-book-reader"></i>
+                    <h3>Study Guide</h3>
+                    <p>Complete study guide for Algebra</p>
+                    <button class="resource-btn">Download</button>
+                </div>
+                <div class="practice-card">
+                    <i class="fas fa-video"></i>
+                    <h3>Example Videos</h3>
+                    <p>See worked examples for every topic</p>
+                    <button class="resource-btn">Watch Videos</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" title="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>The SolvEd Tutor</h3>
+                <p>Your trusted platform for educational excellence</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="formula-sheets.html">Formula Sheets</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="ebooks.html">E-books</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: info@solvedtutor.com</p>
+                <p>Phone: 1-800-SOLVED</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 The SolvEd Tutor. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <style>
+        /* Subject Page Specific Styles */
+        
+        .subject-hero {
+            background: linear-gradient(135deg, #0066ff 0%, #0052cc 100%);
+            color: white;
+            padding: 80px var(--spacing-md);
+            text-align: center;
+            min-height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 0;
+        }
+
+        .subject-hero-content h1 {
+            font-size: 3rem;
+            margin-bottom: var(--spacing-md);
+            font-weight: 800;
+        }
+
+        .subject-hero-content p {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        .subject-overview {
+            padding: 80px var(--spacing-md);
+            background-color: var(--bg-primary);
+            transition: var(--transition);
+        }
+
+        body.dark-mode .subject-overview {
+            background-color: var(--dark-bg-primary);
+        }
+
+        .topics-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-lg);
+        }
+
+        .topic-card {
+            background-color: var(--bg-secondary);
+            padding: var(--spacing-lg);
+            border-radius: 12px;
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 12px var(--shadow-color);
+            animation: fadeInUp 0.6s ease;
+        }
+
+        body.dark-mode .topic-card {
+            background-color: var(--dark-bg-secondary);
+            box-shadow: 0 4px 12px var(--dark-shadow-color);
+        }
+
+        .topic-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px var(--shadow-color);
+        }
+
+        body.dark-mode .topic-card:hover {
+            box-shadow: 0 8px 20px var(--dark-shadow-color);
+        }
+
+        .topic-card i {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .topic-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: var(--spacing-xs);
+            color: var(--text-primary);
+        }
+
+        body.dark-mode .topic-card h3 {
+            color: var(--dark-text-primary);
+        }
+
+        .topic-card p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        body.dark-mode .topic-card p {
+            color: var(--dark-text-secondary);
+        }
+
+        .video-tutorials {
+            padding: 80px var(--spacing-md);
+            background-color: var(--bg-secondary);
+            transition: var(--transition);
+        }
+
+        body.dark-mode .video-tutorials {
+            background-color: var(--dark-bg-secondary);
+        }
+
+        .videos-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--spacing-lg);
+        }
+
+        .video-item {
+            background-color: var(--bg-primary);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px var(--shadow-color);
+            transition: var(--transition);
+            animation: fadeInUp 0.6s ease;
+        }
+
+        body.dark-mode .video-item {
+            background-color: var(--dark-bg-secondary);
+            box-shadow: 0 4px 12px var(--dark-shadow-color);
+        }
+
+        .video-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px var(--shadow-color);
+        }
+
+        body.dark-mode .video-item:hover {
+            box-shadow: 0 12px 30px var(--dark-shadow-color);
+        }
+
+        .video-item h3 {
+            padding: 0 var(--spacing-md);
+            padding-top: var(--spacing-md);
+            color: var(--text-primary);
+            font-size: 1.2rem;
+        }
+
+        body.dark-mode .video-item h3 {
+            color: var(--dark-text-primary);
+        }
+
+        .video-item p {
+            padding: var(--spacing-sm) var(--spacing-md);
+            color: var(--text-secondary);
+        }
+
+        body.dark-mode .video-item p {
+            color: var(--dark-text-secondary);
+        }
+
+        .formula-section {
+            padding: 80px var(--spacing-md);
+            background-color: var(--bg-primary);
+            transition: var(--transition);
+        }
+
+        body.dark-mode .formula-section {
+            background-color: var(--dark-bg-primary);
+        }
+
+        .formula-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: var(--spacing-lg);
+        }
+
+        .formula-card {
+            background-color: var(--bg-secondary);
+            padding: var(--spacing-lg);
+            border-radius: 12px;
+            box-shadow: 0 4px 12px var(--shadow-color);
+            transition: var(--transition);
+            animation: fadeInUp 0.6s ease;
+        }
+
+        body.dark-mode .formula-card {
+            background-color: var(--dark-bg-secondary);
+            box-shadow: 0 4px 12px var(--dark-shadow-color);
+        }
+
+        .formula-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px var(--shadow-color);
+        }
+
+        body.dark-mode .formula-card:hover {
+            box-shadow: 0 8px 20px var(--dark-shadow-color);
+        }
+
+        .formula-card h3 {
+            color: var(--accent-color);
+            margin-bottom: var(--spacing-md);
+            font-size: 1.3rem;
+        }
+
+        .formula-content {
+            margin-bottom: var(--spacing-lg);
+            padding-bottom: var(--spacing-lg);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        body.dark-mode .formula-content {
+            border-bottom-color: var(--dark-border-color);
+        }
+
+        .formula-content p {
+            margin-bottom: var(--spacing-sm);
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.8;
+        }
+
+        body.dark-mode .formula-content p {
+            color: var(--dark-text-secondary);
+        }
+
+        .notes-section {
+            padding: 80px var(--spacing-md);
+            background-color: var(--bg-secondary);
+            transition: var(--transition);
+        }
+
+        body.dark-mode .notes-section {
+            background-color: var(--dark-bg-secondary);
+        }
+
+        .notes-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--spacing-lg);
+        }
+
+        .note-card {
+            background-color: var(--bg-primary);
+            padding: var(--spacing-lg);
+            border-radius: 12px;
+            box-shadow: 0 4px 12px var(--shadow-color);
+            transition: var(--transition);
+            animation: fadeInUp 0.6s ease;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        body.dark-mode .note-card {
+            background-color: var(--dark-bg-secondary);
+            box-shadow: 0 4px 12px var(--dark-shadow-color);
+        }
+
+        .note-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px var(--shadow-color);
+        }
+
+        body.dark-mode .note-card:hover {
+            box-shadow: 0 8px 20px var(--dark-shadow-color);
+        }
+
+        .note-header {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .note-header i {
+            color: var(--accent-color);
+            font-size: 1.5rem;
+        }
+
+        .note-header h3 {
+            color: var(--text-primary);
+            font-size: 1.2rem;
+        }
+
+        body.dark-mode .note-header h3 {
+            color: var(--dark-text-primary);
+        }
+
+        .note-card p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.8;
+        }
+
+        body.dark-mode .note-card p {
+            color: var(--dark-text-secondary);
+        }
+
+        .practice-section {
+            padding: 80px var(--spacing-md);
+            background-color: var(--bg-primary);
+            transition: var(--transition);
+        }
+
+        body.dark-mode .practice-section {
+            background-color: var(--dark-bg-primary);
+        }
+
+        .resource-cards {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-lg);
+        }
+
+        .practice-card {
+            background-color: var(--bg-secondary);
+            padding: var(--spacing-lg);
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 12px var(--shadow-color);
+            transition: var(--transition);
+            animation: fadeInUp 0.6s ease;
+        }
+
+        body.dark-mode .practice-card {
+            background-color: var(--dark-bg-secondary);
+            box-shadow: 0 4px 12px var(--dark-shadow-color);
+        }
+
+        .practice-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px var(--shadow-color);
+        }
+
+        body.dark-mode .practice-card:hover {
+            box-shadow: 0 12px 30px var(--dark-shadow-color);
+        }
+
+        .practice-card i {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .practice-card h3 {
+            color: var(--text-primary);
+            margin-bottom: var(--spacing-xs);
+            font-size: 1.3rem;
+        }
+
+        body.dark-mode .practice-card h3 {
+            color: var(--dark-text-primary);
+        }
+
+        .practice-card p {
+            color: var(--text-secondary);
+            margin-bottom: var(--spacing-md);
+            font-size: 0.95rem;
+        }
+
+        body.dark-mode .practice-card p {
+            color: var(--dark-text-secondary);
+        }
+
+        .resource-btn {
+            background-color: var(--accent-color);
+            color: white;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .resource-btn:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 768px) {
+            .subject-hero-content h1 {
+                font-size: 2.2rem;
+            }
+
+            .subject-hero-content p {
+                font-size: 1rem;
+            }
+
+            .topics-grid,
+            .videos-grid,
+            .formula-grid,
+            .notes-grid,
+            .resource-cards {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .subject-hero {
+                padding: 50px var(--spacing-md);
+                min-height: 250px;
+            }
+
+            .subject-hero-content h1 {
+                font-size: 1.8rem;
+            }
+
+            .subject-hero-content p {
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
